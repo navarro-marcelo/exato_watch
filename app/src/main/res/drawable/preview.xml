@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="450dp"
+    android:height="450dp"
+    android:viewportWidth="450"
+    android:viewportHeight="450">
+
+    <!-- Fundo escuro -->
+    <path
+        android:pathData="M225,225m-225,0a225,225 0,1 1,450 0a225,225 0,1 1,-450 0"
+        android:fillColor="#1A1A1A"/>
+
+    <!-- Anel externo sutil -->
+    <path
+        android:pathData="M225,225m-217,0a217,217 0,1 1,434 0a217,217 0,1 1,-434 0"
+        android:strokeColor="#3D3D3D"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.2"
+        android:fillColor="#00000000"/>
+
+    <!-- Escudo do logo -->
+    <path
+        android:pathData="M148,58 L176,58 Q180,58 180,62 L180,82 Q180,86 176,86 L148,86 Q144,86 144,82 L144,62 Q144,58 148,58 Z"
+        android:strokeColor="#3D3D3D"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"/>
+    <!-- Ponta do escudo -->
+    <path android:pathData="M154,84 L170,84 L170,88 L154,88 Z" android:fillColor="#3D3D3D"/>
+    <path android:pathData="M158,88 L166,88 L166,92 L158,92 Z" android:fillColor="#3D3D3D"/>
+    <path android:pathData="M160,92 L164,92 L164,95 L160,95 Z" android:fillColor="#3D3D3D"/>
+    <!-- Linhas do documento -->
+    <path android:pathData="M152,66 L172,66 L172,68 L152,68 Z" android:fillColor="#3D3D3D"/>
+    <path android:pathData="M152,72 L172,72 L172,74 L152,74 Z" android:fillColor="#3D3D3D"/>
+    <path android:pathData="M152,78 L165,78 L165,80 L152,80 Z" android:fillColor="#3D3D3D"/>
+
+    <!-- Texto EXATO -->
+    <path
+        android:pathData="M190,60 L190,85 L210,85 L210,80 L195,80 L195,75 L207,75 L207,70 L195,70 L195,65 L210,65 L210,60 Z"
+        android:fillColor="#3D3D3D"/>
+    <path
+        android:pathData="M215,60 L223,72.5 L215,85 L222,85 L227,77 L232,85 L239,85 L231,72.5 L239,60 L232,60 L227,68 L222,60 Z"
+        android:fillColor="#3D3D3D"/>
+    <path
+        android:pathData="M245,85 L252,60 L262,60 L269,85 L263,85 L261,78 L253,78 L251,85 Z M257,63 L254,73 L260,73 Z"
+        android:fillColor="#3D3D3D"/>
+    <!-- Detalhe dourado no A -->
+    <path android:pathData="M253,75 L261,75 L261,77 L253,77 Z" android:fillColor="#F5A623"/>
+    <path
+        android:pathData="M272,60 L297,60 L297,65 L287,65 L287,85 L282,85 L282,65 L272,65 Z"
+        android:fillColor="#3D3D3D"/>
+    <path
+        android:pathData="M302,60 L322,60 Q330,60 330,68 L330,77 Q330,85 322,85 L302,85 Q294,85 294,77 L294,68 Q294,60 302,60 Z M304,65 Q299,65 299,70 L299,75 Q299,80 304,80 L320,80 Q325,80 325,75 L325,70 Q325,65 320,65 Z"
+        android:fillColor="#3D3D3D"/>
+
+    <!-- Container LCD -->
+    <path
+        android:pathData="M43,115 L407,115 Q415,115 415,123 L415,262 Q415,270 407,270 L43,270 Q35,270 35,262 L35,123 Q35,115 43,115 Z"
+        android:strokeColor="#3D3D3D"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"/>
+
+    <!-- Cantos dourados -->
+    <path android:pathData="M45,125 L60,125 L60,127 L45,127 Z" android:fillColor="#F5A623"/>
+    <path android:pathData="M45,125 L47,125 L47,140 L45,140 Z" android:fillColor="#F5A623"/>
+    <path android:pathData="M390,125 L405,125 L405,127 L390,127 Z" android:fillColor="#F5A623"/>
+    <path android:pathData="M403,125 L405,125 L405,140 L403,140 Z" android:fillColor="#F5A623"/>
+    <path android:pathData="M45,258 L60,258 L60,260 L45,260 Z" android:fillColor="#F5A623"/>
+    <path android:pathData="M45,245 L47,245 L47,260 L45,260 Z" android:fillColor="#F5A623"/>
+    <path android:pathData="M390,258 L405,258 L405,260 L390,260 Z" android:fillColor="#F5A623"/>
+    <path android:pathData="M403,245 L405,245 L405,260 L403,260 Z" android:fillColor="#F5A623"/>
+
+    <!-- Hora 12:34 em cinza -->
+    <group android:translateX="50" android:translateY="150">
+        <!-- 1 -->
+        <path
+            android:pathData="M0,0 L18,0 L18,70 L10,70 L10,8 L0,8 Z"
+            android:fillColor="#3D3D3D"/>
+        <!-- 2 -->
+        <path
+            android:pathData="M28,0 L58,0 L58,8 L36,8 L36,30 L58,30 L58,70 L28,70 L28,62 L50,62 L50,38 L28,38 Z"
+            android:fillColor="#3D3D3D"/>
+        <!-- : -->
+        <path android:pathData="M72,20 L82,20 L82,30 L72,30 Z" android:fillColor="#3D3D3D"/>
+        <path android:pathData="M72,45 L82,45 L82,55 L72,55 Z" android:fillColor="#3D3D3D"/>
+        <!-- 3 -->
+        <path
+            android:pathData="M95,0 L125,0 L125,70 L95,70 L95,62 L117,62 L117,38 L100,38 L100,30 L117,30 L117,8 L95,8 Z"
+            android:fillColor="#3D3D3D"/>
+        <!-- 4 -->
+        <path
+            android:pathData="M138,0 L146,0 L146,30 L168,30 L168,0 L176,0 L176,70 L168,70 L168,38 L138,38 Z"
+            android:fillColor="#3D3D3D"/>
+    </group>
+
+    <!-- Segundos 56 em dourado -->
+    <path
+        android:pathData="M335,145 L395,145 Q400,145 400,150 L400,195 Q400,200 395,200 L335,200 Q330,200 330,195 L330,150 Q330,145 335,145 Z"
+        android:strokeColor="#3D3D3D"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"/>
+    <path
+        android:pathData="M345,160 L370,160 L370,165 L350,165 L350,175 L370,175 L370,190 L345,190 L345,185 L365,185 L365,180 L345,180 Z"
+        android:fillColor="#F5A623"/>
+    <path
+        android:pathData="M378,160 L395,160 L395,165 L383,165 L383,175 L395,175 L395,190 L378,190 L378,185 L390,185 L390,180 L378,180 Z"
+        android:fillColor="#F5A623"/>
+
+    <!-- SEC label -->
+    <path
+        android:pathData="M355,150 L365,150 L365,153 L355,153 Z"
+        android:fillColor="#3D3D3D"
+        android:fillAlpha="0.6"/>
+
+    <!-- Dia da semana e data -->
+    <path android:pathData="M50,250 L100,250 L100,258 L50,258 Z" android:fillColor="#3D3D3D" android:fillAlpha="0.5"/>
+    <!-- Separador dourado -->
+    <path android:pathData="M220,252 L222,252 L222,264 L220,264 Z" android:fillColor="#F5A623"/>
+    <path android:pathData="M235,250 L350,250 L350,258 L235,258 Z" android:fillColor="#3D3D3D" android:fillAlpha="0.5"/>
+
+    <!-- Bateria -->
+    <path
+        android:pathData="M70,299 L106,299 Q109,299 109,302 L109,317 Q109,320 106,320 L70,320 Q67,320 67,317 L67,302 Q67,299 70,299 Z"
+        android:strokeColor="#3D3D3D"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"/>
+    <path android:pathData="M109,305 L113,305 L113,314 L109,314 Z" android:fillColor="#3D3D3D"/>
+    <!-- Nível bateria -->
+    <path android:pathData="M70,302 L100,302 L100,317 L70,317 Z" android:fillColor="#F5A623"/>
+    <!-- Porcentagem -->
+    <path android:pathData="M120,302 L160,302 L160,315 L120,315 Z" android:fillColor="#3D3D3D" android:fillAlpha="0.5"/>
+
+    <!-- Passos -->
+    <path
+        android:pathData="M260,309m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0"
+        android:strokeColor="#3D3D3D"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"/>
+    <path
+        android:pathData="M260,309m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"
+        android:fillColor="#F5A623"/>
+    <path android:pathData="M278,302 L340,302 L340,315 L278,315 Z" android:fillColor="#3D3D3D" android:fillAlpha="0.5"/>
+
+    <!-- Heart rate -->
+    <path
+        android:pathData="M175,353m-8,0a8,7 0,1 1,16 0a8,7 0,1 1,-16 0"
+        android:fillColor="#E53935"/>
+    <path android:pathData="M195,347 L250,347 L250,360 L195,360 Z" android:fillColor="#3D3D3D" android:fillAlpha="0.5"/>
+
+    <!-- VERIFIED status -->
+    <path
+        android:pathData="M185,387m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"
+        android:fillColor="#F5A623"/>
+    <path android:pathData="M198,382 L250,382 L250,392 L198,392 Z" android:fillColor="#3D3D3D" android:fillAlpha="0.4"/>
+
+</vector>

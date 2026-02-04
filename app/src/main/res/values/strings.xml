@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Exato Digital</string>
+    <string name="watchface_name">Exato Digital</string>
+    <string name="config_title">Configurar Exato</string>
+
+    <!-- Descrições de configuração -->
+    <string name="primary_color">Cor Principal</string>
+    <string name="background_color">Cor de Fundo</string>
+    <string name="accent_color">Cor de Destaque</string>
+</resources>
